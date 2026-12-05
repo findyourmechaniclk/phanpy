@@ -1,6 +1,7 @@
 name: Bundle Size Report
 
 on:
+  workflow_dispatch:
   pull_request:
     branches: [production]
 
