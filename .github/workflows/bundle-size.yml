@@ -39,6 +39,8 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 24
+          cache: "npm"
+          cache-dependency-path: tag-build/package-lock.json
 
       - parallel:
           - name: Build tag
